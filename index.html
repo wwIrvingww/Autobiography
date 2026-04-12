@@ -986,6 +986,7 @@ function animateScene(scene, part) {
   qsa('[id^="r"]', scene).forEach(r => {
     if (/^r\d/.test(r.id)) {
       r.classList.remove('on');
+      if (/^r\d+$/.test(r.id)) r.textContent = '';
       r.textContent = '';
       r.style.display = 'none';
     }

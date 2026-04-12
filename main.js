@@ -269,7 +269,7 @@ function animateScene(scene, part) {
   qsa('[id^="r"]', scene).forEach(r => {
     if (/^r\d/.test(r.id)) {
       r.classList.remove('on');
-      r.textContent = '';
+      if (/^r\d+$/.test(r.id)) r.textContent = '';
       r.style.display = 'none';
     }
   });
