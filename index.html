@@ -833,6 +833,7 @@ function loadTrack(idx) {
   el.src = SONGS[idx];
   const name = SONGS[idx].split('/').pop().replace(/\.[^.]+$/, '');
   $('audio-track').textContent = name;
+  el.load();
   el.play().then(() => { $('audio-play').textContent = '⏸'; }).catch(() => {});
 }
 
